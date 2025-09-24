@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+
+.container {
+    height: 500px;
+    width: 520px;
+    padding: 30px 50px;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 0.034);
+    backdrop-filter: blur(80px);
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 3px 3px 3px rgba(0,0,0,0.089);
+    color: rgb(0, 0, 0);
+
+    font-family: cursive;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 185%;
+}
+
+.glass {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    margin: 30px;
+    color: rgb(0, 0, 0);
+}
+
+h3 {
+    color: rgb(255, 0, 0);
+}
+
+.Tip {
+    color: rgb(136, 255, 0);
+}
+
+h2 {
+    color: rgb(255, 0, 0);
+}
+
+.navbar {
+    background: url('minecraft.jpg') no-repeat;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: cursive;
+    
+    
+}
+
+body {
+    height: 100%;
+    background: url('minecraft.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.navbar .navbar-nav {
+    color: #ffffff;
+}
+
+.form-select {
+    justify-content: center;
+}
+
+.btn-secondary {
+    font-family: cursive;
+}
+
+.form-select {
+    font-family: cursive;
+    backdrop-filter: blur(10px);
+    border: 1px solid gray;
+    border-radius: 8px;
+}
